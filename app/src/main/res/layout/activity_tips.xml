@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/btnBackTips"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="← Назад"
+        android:textSize="18sp"
+        android:textColor="?attr/colorPrimary"
+        android:padding="8dp"
+        android:layout_marginTop="24dp"
+        android:background="?attr/selectableItemBackground"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Совет дня"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#4A148C"
+        app:layout_constraintTop_toBottomOf="@id/btnBackTips"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp"/>
+
+    <ImageView
+        android:id="@+id/imgLamp"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/ic_star_filled"
+        app:tint="#FFC107"
+        app:layout_constraintTop_toBottomOf="@id/tvBigTip"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp"/>
+
+    <!-- Текст совета (снизу картинки) -->
+    <TextView
+        android:id="@+id/tvBigTip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Загрузка..."
+        android:textSize="22sp"
+        android:textStyle="italic"
+        android:gravity="center"
+        android:lineSpacingExtra="6dp"
+        app:layout_constraintTop_toBottomOf="@id/btnBackTips"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="120dp"/>
+
+    <Button
+        android:id="@+id/btnNextTip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Следующий совет 🔄"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginBottom="32dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

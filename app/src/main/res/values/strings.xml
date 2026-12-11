@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">EnglishWordsApp2</string>
+    <string name="student_info">Выполнила: Меус Кира Константиновна, Группа: 402-ИС-23</string>
+    <string name="close_desc">Закрыть экран</string>
+    <string name="variant_1">Сломать</string>
+    <string name="variant_2">Сон</string>
+    <string name="variant_3">Галактика</string>
+    <string name="variant_4">Утюг</string>
+    <string name="button_skip">SKIP</string>
+</resources>
